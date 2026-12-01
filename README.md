@@ -6,12 +6,13 @@ A lightweight, plug-and-play Windows utility designed to fix the severe framerat
 
 ## ⚠️ Why This Tool Exists (The v2.8.0+ Lag Issue)
 
-Since **Owl3D v2.8.0**, a known issue occurs when using **Live 3D Screen** on the **Owl3D Shift** monitor:
-* Whenever the Windows mouse cursor (or an overlay) remains visible on the Owl3D Shift screen, **rendering performance drops drastically**, causing heavy lag and stuttering—even on high-end hardware.
-* As soon as the cursor leaves the Owl3D Shift monitor, **smoothness and full framerate return immediately**.
+Since **Owl3D v2.8.0**, a noticeable performance issue occurs when using **Live 3D Screen** on the **Owl3D Shift** monitor:
+* Whenever the Windows mouse cursor (or an overlay) remains visible on the Owl3D Shift screen, **rendering performance drops drastically**, causing heavy lag and stuttering—even on top-tier hardware.
+* This slowdown is especially noticeable with the **new head-tracking 3D parallax feature**, where head movements feel sluggish and choppy as long as the cursor stays on the display.
+* As soon as the cursor leaves the Owl3D Shift monitor, **full framerate and instant head-tracking 3D parallax responsiveness return immediately**.
 
 ### How This Workaround Solves It
-1. **Auto-Park After 0.5s Idle:** Whenever you stop moving your mouse on the **Owl3D Shift** monitor for **500 ms (0.5 seconds)**, the cursor automatically jumps to the center of your **Primary Monitor**, instantly restoring smooth 3D playback.
+1. **Auto-Park After 0.5s Idle:** Whenever you stop moving your mouse on the **Owl3D Shift** monitor for **500 ms (0.5 seconds)**, the cursor automatically jumps to the center of your **Primary Monitor**, instantly restoring smooth 3D playback and responsive head-tracking parallax.
 2. **Instant Return to Origin:** The very millisecond you move or click your mouse again, the cursor snaps right back to its **exact previous position** on the Owl3D Shift.
 
 ---
